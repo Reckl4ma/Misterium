@@ -1,0 +1,37 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"Walk": {
+			"loop": true,
+			"animation_length": 4,
+			"bones": {
+				"Right_Leg": {
+					"rotation": {
+						"0.0": {
+							"vector": [50, 0, 0]
+						},
+						"2.0": {
+							"vector": [-35, 0, 0]
+						},
+						"4.0": {
+							"vector": [50, 0, 0]
+						}
+					}
+				},
+				"Left_Leg": {
+					"rotation": {
+						"0.0": {
+							"vector": [-30, 0, 0]
+						},
+						"2.0": {
+							"vector": [50, 0, 0]
+						},
+						"4.0": {
+							"vector": [-30, 0, 0]
+						}
+					}
+				}
+			}
+		}
+	}
+}
